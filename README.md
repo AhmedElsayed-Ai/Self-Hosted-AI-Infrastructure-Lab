@@ -104,3 +104,9 @@ The original Open WebUI source archive is not republished. No authorship of upst
 - [Qwen2.5-Coder](https://ollama.com/library/qwen2.5-coder)
 
 This repository documents infrastructure integration and troubleshooting, not original development of the upstream applications.
+
+## Languages, tools and evidence status
+
+**Languages and file formats:** Bash, HTTP API, systemd, SVG, Markdown.
+
+Upstream Open WebUI source archive was reviewed, not republished. Historical Ollama execution and user-confirmed UI connection are distinguished from missing screenshots, installation method and current runtime checks. The Bash helper is a new diagnostic reference; no GPU remediation or production security is claimed.
