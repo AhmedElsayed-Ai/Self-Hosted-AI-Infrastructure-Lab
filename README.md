@@ -2,6 +2,8 @@
 
 **Ahmed Elsayed · Personal Linux application deployment and support lab**
 
+[Ahmed Elsayed — Personal Website & Technical Portfolio](https://ahmedelsayed-ai.github.io/AhmedElsayed-Ai/)
+
 A local large language model (LLM) infrastructure case study focused on deploying a model-serving backend, managing a Linux service, integrating a browser-based application and diagnosing inference resource allocation.
 
 ## Project overview
